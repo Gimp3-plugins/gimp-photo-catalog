@@ -1,0 +1,7 @@
+Pillow>=10.0,<13
+rawpy==0.28.0
+tifffile==2026.11.26
+numpy>=1.26
+PyQt5>=5.15.11,<6
+exifread>=3.0,<4
+pywin32>=306; sys_platform == "win32"
